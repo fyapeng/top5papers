@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-16 01:32 UTC",
+ "updated_at": "2026-11-23 02:09 UTC",
  "since": "2026-01-01",
  "journals": {
   "AER": {
@@ -8,21 +8,21 @@
   },
   "JPE": {
    "name": "Journal of Political Economy",
-   "count": 104
+   "count": 108
   },
   "QJE": {
    "name": "Quarterly Journal of Economics",
-   "count": 70
+   "count": 71
   },
   "RES": {
    "name": "Review of Economic Studies",
-   "count": 213
+   "count": 215
   },
   "ECTA": {
    "name": "Econometrica",
-   "count": 53
+   "count": 65
   }
  },
- "pending_abstracts": 11,
+ "pending_abstracts": 12,
  "untranslated": 0
 }

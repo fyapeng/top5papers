@@ -1,5 +1,154 @@
 [
  {
+  "doi": "10.1086/745091",
+  "journal": "JPE",
+  "title": "Deterrence or Backlash? Arrests and the Dynamics of Domestic Violence",
+  "authors": [
+   "Sofia Amaral",
+   "Gordon B. Dahl",
+   "Timo Hener",
+   "Victoria Kaiser",
+   "Helmut Rainer"
+  ],
+  "abstract": "",
+  "abstract_source": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-20",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "威慑还是反弹？逮捕与家庭暴力的动态",
+  "abstract_cn": ""
+ },
+ {
+  "doi": "10.1086/745094",
+  "journal": "JPE",
+  "title": "Market Response to Racial Uprisings",
+  "authors": [
+   "Bocar A. Ba",
+   "Roman Rivera",
+   "Alexander Whitefield"
+  ],
+  "abstract": "Do investors anticipate that demands for racial equity will impact companies? We explore this question in the context of the Black Lives Matter (BLM) movement—the largest racially motivated protest movement in U.S. history—and its effect on the U.S. policing industry using a novel dataset on publicly traded firms contracting with the police. It is unclear whether the BLM uprisings were likely to increase or decrease market valuations of firms contracting heavily with police because of the increased interest in reforming the police, fears over rising crime, and pushes to “defund the police”. We find, in contrast to the predictions of economics experts we surveyed, that in the three weeks following incidents triggering BLM uprisings, policing firms experienced a stock price increase of seven percentage points relative to the stock prices of nonpolicing firms in similar industries. In particular, firms producing surveillance technology and police accountability tools experienced higher returns following BLM activism–related events. Furthermore, policing firms’ fundamentals, such as sales, improved after the murder of George Floyd, suggesting that policing firms’ future performances bore out investors' positive expectations following incidents triggering BLM uprisings. Our research shows how—despite BLM’s calls to reduce investment in policing and explore alternative public safety approaches—the financial market has translated high-profile violence against Black civilians and calls for systemic change into shareholder gains and additional revenues for police suppliers.",
+  "abstract_source": "openalex",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-19",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "市场对种族抗争的反应",
+  "abstract_cn": "投资者是否预期种族平等诉求会影响企业？我们在黑人的命也是命（BLM）运动的背景下探讨这一问题；该运动是美国历史上规模最大的、以种族为动机的抗议运动。我们使用一个关于与警方签约的上市公司的新数据集，考察该运动对美国警务行业的影响。由于改革警察的呼声增强、对犯罪上升的担忧以及削减警察经费的推动，BLM 抗议浪潮究竟可能提高还是降低与警方大量签约企业的市场估值，尚不清楚。我们发现，与我们调查的经济学专家的预测相反，在引发 BLM 抗议浪潮的事件发生后的三周内，警务企业的股价相对于相似行业中非警务企业的股价上涨了七个百分点。特别是，生产监控技术和警察问责工具的企业在与 BLM 行动主义相关的事件之后获得了更高的收益率。此外，警务企业的基本面（如销售额）在乔治·弗洛伊德被谋杀后有所改善，这表明警务企业的未来业绩印证了在引发 BLM 抗议浪潮的事件之后投资者的积极预期。我们的研究表明，尽管 BLM 呼吁减少对警务的投入并探索替代性的公共安全方案，金融市场仍将备受关注的针对黑人平民的暴力事件以及系统性变革的呼声，转化为股东收益和警务供应商的额外收入。",
+  "abstract_cn_src": "Do investors anticipate that demands for racial equity will impact companies? We"
+ },
+ {
+  "doi": "10.1086/745092",
+  "journal": "JPE",
+  "title": "Intermediate Input Prices and the Labor Share",
+  "authors": [
+   "Juanma Castro-Vincenzi",
+   "Benny Kleinman"
+  ],
+  "abstract": "We argue that the relative price of materials is an important determinant of the labor share of income. When materials and primary inputs are complements and the profit share is positive, a higher price of materials lowers the labor share and raises the profit share of value added, without requiring markups or returns to scale to change. We show that materials-price fluctuations align with U.S. labor-share trends, provide causal evidence on this mechanism across industries and commuting zones, and quantify its importance in a dynamic quantitative model. Finally, we use our mechanism to rationalize differential labor-share trends across countries. Institutional subscribers to the NBER working paper series, and residents of developing countries may download this paper without additional charge at www.nber.org.",
+  "abstract_source": "openalex",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-19",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "中间投入品价格与劳动份额",
+  "abstract_cn": "本文认为，材料的相对价格是劳动收入份额的重要决定因素。当材料与初级投入互补且利润份额为正时，材料价格上升会降低劳动收入份额并提高增加值中的利润份额，且不需要加成率或规模报酬发生变化。我们表明，材料价格波动与美国劳动收入份额趋势相一致，提供了该机制在行业和通勤区层面的因果证据，并在动态定量模型中量化了其重要性。最后，我们用该机制解释各国劳动收入份额趋势的差异。NBER 工作论文系列的机构订阅者以及发展中国家居民可在 www.nber.org 免费下载本文。",
+  "abstract_cn_src": "We argue that the relative price of materials is an important determinant of the"
+ },
+ {
+  "doi": "10.1086/745090",
+  "journal": "JPE",
+  "title": "Unemployment Benefits and Unemployment in the Great Recession: The Role of Equilibrium Effects",
+  "authors": [
+   "Marcus Hagedorn",
+   "Fatih Karahan",
+   "Iourii Manovskii",
+   "Kurt Mitman"
+  ],
+  "abstract": "Equilibrium labor market theory suggests that unemployment benefit extensions affect unemployment by impacting both job search decisions by the unemployed and job creation decisions by employers. The existing empirical literature focused on the former effect only. We develop a new methodology necessary to incorporate the measurement of the latter effect. Implementing this methodology in the data, we find that benefit extensions raise equilibrium wages and lead to a sharp contraction in vacancy creation and employment and a rise in unemployment.",
+  "abstract_source": "openalex",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-19",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "大衰退期间的失业保险金与失业：均衡效应的作用",
+  "abstract_cn": "均衡劳动力市场理论表明，延长失业救济金会同时通过影响失业者的求职决策和雇主的岗位创造决策来影响失业。现有实证文献仅关注了前一种效应。我们提出了一种必要的新方法，以将后一种效应的测度纳入分析。将该方法应用于数据后，我们发现，延长失业救济金会提高均衡工资，并导致空缺岗位创造和就业急剧收缩以及失业上升。",
+  "abstract_cn_src": "Equilibrium labor market theory suggests that unemployment benefit extensions af"
+ },
+ {
+  "doi": "10.1093/restud/rdag125",
+  "journal": "RES",
+  "title": "From Design to Disclosure",
+  "authors": [
+   "S Nageeb Ali",
+   "Andreas Kleiner",
+   "Kun Zhang"
+  ],
+  "abstract": "We study the role of hard information in contractual and market settings in which the receiver can flexibly adjust allocations and transfers in response to the sender's disclosure. These settings include monopoly pricing, insurance contracting, and policy negotiations. Across these settings, the sender is worst off if she reveals her type completely because the receiver would then adjust the terms of trade to extract her surplus. Taking this feature as our central departure from the literature, we characterize the entire set of equilibrium payoffs in these disclosure games. We prove an equivalence result: a payoff profile can be approximated by an equilibrium of the disclosure game if and only if it can be achieved through information design. Thus, there exist equilibria in which the sender obtains approximately her commitment payoff.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-18",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "从设计到披露",
+  "abstract_cn": "我们研究硬信息在合同与市场环境中的作用；在这些环境中，接收者可以针对发送者的披露灵活调整配置和转移支付。这些环境包括垄断定价、保险合同和政策谈判。在这些环境中，如果发送者完全揭示其类型，她的境况最差，因为接收者随后会调整交易条件以攫取她的剩余。我们以这一特征作为相对于既有文献的核心区别，刻画这些披露博弈中全部均衡收益的集合。我们证明一个等价性结果：一个收益组合能够由该披露博弈的某个均衡近似，当且仅当它能够通过信息设计实现。因此，存在一些均衡，在其中发送者近似获得其承诺收益。",
+  "abstract_cn_src": "We study the role of hard information in contractual and market settings in whic"
+ },
+ {
+  "doi": "10.1093/restud/rdag122",
+  "journal": "RES",
+  "title": "Meritocracy and Homophily in Collegial Organizations",
+  "authors": [
+   "Paul-Henri Moisson",
+   "Jean Tirole"
+  ],
+  "abstract": "In collegial organizations, homophily jeopardizes the recruitment of the most talented (“meritocracy”). We analyze the dynamics and welfare properties of an organization whose incumbent members coopt new ones in a forward-looking manner. We identify organizations in which meritocracy is likely to give way to favoritism and entrenchment, and investigate policy interventions (such as affirmative action, quality-based or diversity-based funding, discretionary overruling of majority decisions, blind hiring processes) and their unintended consequences.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-17",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "合议制组织中的择优机制与同质性偏好",
+  "abstract_cn": "在合议制组织中，同质性偏好会危及对最有才华者的招募（“贤能制”）。我们分析一个组织动态与福利性质，该组织现有成员以前瞻性方式增选新成员。我们识别出贤能制可能让位于任人唯亲和职位固化的组织，并考察政策干预（如平权行动、基于质量或基于多元性的资助、对多数决定的自由裁量推翻、盲选招聘流程）及其非预期后果。",
+  "abstract_cn_src": "In collegial organizations, homophily jeopardizes the recruitment of the most ta"
+ },
+ {
+  "doi": "10.1093/qje/qjag059",
+  "journal": "QJE",
+  "title": "Earnings Instability",
+  "authors": [
+   "Peter Ganong",
+   "Pascal Noel",
+   "Christina Patterson",
+   "Joseph Vavra",
+   "Alexander Weinberg"
+  ],
+  "abstract": "This paper uses high-frequency administrative data to show that most U.S. workers experience substantial month-to-month fluctuations in pay, even within ongoing employment relationships. Monthly earnings instability is pervasive but is masked in annual data. Moreover, this instability is unequally distributed: lower-income, hourly workers face more instability than higher-income, salaried workers. Firm-driven fluctuations in hours account for a large share of this instability. Monthly earnings instability, in turn, increases spending volatility and job separations. Short-term earnings risk is therefore a significant feature of the labor market and falls disproportionately on the most financially fragile workers.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-17",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "收入不稳定性",
+  "abstract_cn": "本文利用高频行政数据表明，大多数美国劳动者即使在持续雇佣关系中，也经历显著的薪酬月度波动。月收入不稳定性普遍存在，但在年度数据中被掩盖。此外，这种不稳定性分布不均：低收入小时工比高收入受薪劳动者面临更高的不稳定性。企业驱动的工作时长波动占这种不稳定性的很大比例。月收入不稳定性进而提高了支出波动和离职。因此，短期收入风险是劳动力市场的重要特征，并且不成比例地落在财务最脆弱的劳动者身上。",
+  "abstract_cn_src": "This paper uses high-frequency administrative data to show that most U.S. worker"
+ },
+ {
   "doi": "10.1093/restud/rdag100",
   "journal": "RES",
   "title": "Aspiring to a Better Future: Can a Simple Psychological Intervention Reduce Poverty?",
@@ -1815,7 +1964,7 @@
  {
   "doi": "10.1086/743898",
   "journal": "JPE",
-  "title": "The Long Run Economic Effects of Medical Innovation and the Role of Opportunities",
+  "title": "The Long-Run Economic Effects of Medical Innovation and the Role of Opportunities",
   "authors": [
    "Sonia Bhalotra",
    "Damian Clarke",
@@ -1825,7 +1974,7 @@
   "abstract_source": "working-paper",
   "volume": "",
   "issue": "",
-  "pages": "",
+  "pages": "000-000",
   "online": "2026-08-31",
   "print": "",
   "first_seen": "2026-10-24",
@@ -2769,13 +2918,13 @@
   "journal": "JPE",
   "title": "How to Get Away with Merger: Stealth Consolidation and Its Effects on US Dialysis",
   "authors": [
-   "Thomas Wollmann"
+   "Thomas G. Wollmann"
   ],
   "abstract": "",
   "abstract_source": "",
   "volume": "",
   "issue": "",
-  "pages": "",
+  "pages": "000-000",
   "online": "2026-07-31",
   "print": "",
   "first_seen": "2026-10-24",
@@ -7112,6 +7261,25 @@
   "abstract_cn": ""
  },
  {
+  "doi": "10.3982/ecta24769",
+  "journal": "ECTA",
+  "title": "The Social Learning Barrier",
+  "authors": [
+   "Florian Brandl"
+  ],
+  "abstract": "Long‐lived agents interact repeatedly in a social network. In each period, each agent observes a private signal, chooses an action, and then observes the actions of her neighbors. We show that the learning rate of the slowest‐learning agent is capped by a constant that depends only on the distribution of the most informative private signal, but not on the number of agents, the network structure, correlations between the private signals, or the agents' strategies. For equilibrium learning with rational agents, the same result bounds the learning rate of every agent in any equilibrium under a broad class of conditions. The result is driven by an information‐theoretic tradeoff between optimal action choices and information revelation.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "1991-2024",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "社会学习壁垒",
+  "abstract_cn": "长期存续的经济主体在社会网络中重复互动。每一期，每个经济主体观察到一个私人信号，选择一个行动，随后观察到其邻居的行动。我们表明，学习最慢的经济主体的学习速率受到一个常数的限制，该常数只取决于信息量最大的私人信号的分布，而不取决于经济主体的数量、网络结构、私人信号之间的相关性，或经济主体的策略。对于理性经济主体的均衡学习，在广泛的一类条件下，同一结果给出了任何均衡中每个经济主体学习速率的上界。该结果由最优行动选择与信息揭示之间的信息论权衡所驱动。",
+  "abstract_cn_src": "Long‐lived agents interact repeatedly in a social network. In each period, each "
+ },
+ {
   "doi": "10.3982/ecta24284",
   "journal": "ECTA",
   "title": "Genetic Prediction and Adverse Selection",
@@ -7133,6 +7301,26 @@
   "abstract_cn_src": "Recent advances have substantially improved our ability to predict disease risk "
  },
  {
+  "doi": "10.3982/ecta24250",
+  "journal": "ECTA",
+  "title": "Optimal Formula Instruments",
+  "authors": [
+   "Kirill Borusyak",
+   "Peter Hull"
+  ],
+  "abstract": "When estimating the effects of treatments defined by complex formulas, researchers often use simple functions of exogenous shocks as instruments. A leading example is “simulated instruments” for public policy eligibility, which capture variation in state‐level policy generosity. We show how more powerful instruments can be constructed by incorporating heterogeneous shock exposure while using a recentering procedure to avoid bias. We characterize the asymptotically efficient instruments in this class and propose an algorithm for constructing feasible approximations to them. Compared to a simulated instrument approach, our approach yields a 44% smaller standard error on the private insurance crowd‐out effect of Medicaid enrollment from the 2014 Affordable Care Act expansions.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2227-2261",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "最优公式工具变量",
+  "abstract_cn": "在估计由复杂公式定义的处理效应时，研究者常将外生冲击的简单函数用作工具变量。一个典型例子是用于判定公共政策资格的“模拟工具变量”，它捕捉州层面政策慷慨程度的变异。我们展示，如何通过纳入异质性冲击暴露，同时采用重新中心化程序以避免偏误，来构造更有力的工具变量。我们刻画了该类工具变量中的渐近有效工具变量，并提出一种构造其可行近似的算法。与模拟工具变量方法相比，我们的方法使 2014 年《平价医疗法案》扩张所导致的 Medicaid 参保对私人保险的挤出效应的标准误缩小了 44%。",
+  "abstract_cn_src": "When estimating the effects of treatments defined by complex formulas, researche"
+ },
+ {
   "doi": "10.3982/ecta24060",
   "journal": "ECTA",
   "title": "Existence of Myopic‐Farsighted Stable Sets in Matching Markets",
@@ -7151,6 +7339,47 @@
   "title_cn": "匹配市场中短视-远见稳定集的存在性",
   "abstract_cn": "在一对一匹配市场的情境中，我们研究短视-远见稳定集：当短视经济主体只考虑其偏离带来的即时收益，而远见经济主体预期反偏离并考虑最终收益时，该稳定集在内部和外部均稳定。我们以构造性方式证明（理性预期）短视-远见稳定集的存在性，其中远见经济主体获得单一收益，而短视经济主体可能获得多重收益。我们的存在性结果可推广至具有任意规模执行联盟的设定，得到联盟短视-远见稳定集；也可推广至执行联盟并非所有成员都必须严格获益的设定，得到短视-远见弱稳定集。当所有远见经济主体均具有单位需求时，我们的结果还可推广至多对一匹配市场。作为一个关键推论，我们为效率调整的延迟接受算法提供了基础，证明当一方为远见型、另一方为短视型时，该算法的结果构成一个单点短视-远见稳定集。",
   "abstract_cn_src": "In the context of one‐to‐one matching markets, we study myopic‐farsighted stable"
+ },
+ {
+  "doi": "10.3982/ecta24013",
+  "journal": "ECTA",
+  "title": "Putting the ‘Finance’ Into ‘Public Finance’: A Theory of Capital Gains Taxation",
+  "authors": [
+   "Mark Aguiar",
+   "Benjamin Moll",
+   "Florian Scheuer"
+  ],
+  "abstract": "Standard optimal capital tax theory abstracts from modeling asset prices, making it unsuitable for thinking about capital gains and wealth taxation. We study optimal redistributive taxation in an environment with asset‐price movements, adopting the modern finance view that asset prices fluctuate not only because of changing cash flows, but also due to other factors (“discount rates”). We show that a combination of realization‐based capital gains and cash flow taxes implements the optimal allocation regardless of the source of asset‐price fluctuations. Moreover, the capital gains tax avoids distortions in portfolio choice (the so‐called lock‐in effect) by targeting total net trades rather than gains from selling individual assets. These results stand in contrast to the classic Haig–Simons comprehensive income tax concept as well as recent proposals for wealth or accrual‐based capital gains taxes.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "1907-1949",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "将“金融”纳入“公共财政”：资本利得税的一个理论",
+  "abstract_cn": "标准最优资本税理论未将资产价格纳入建模，因而并不适合用来思考资本利得税与财富税。本文研究存在资产价格变动时的最优再分配税收，并采纳现代金融学的观点，即资产价格波动不仅源于现金流的变化，也源于其他因素（“贴现率”）。我们表明，无论资产价格波动的来源是什么，基于实现原则的资本利得税与现金流税的组合都能实现最优配置。此外，资本利得税以总净交易而非出售单项资产所获的利得为税基，从而避免了投资组合选择中的扭曲（即所谓的锁定效应）。这些结果与经典的 Haig–Simons 综合所得税概念以及近期关于财富税或按权责发生制计征的资本利得税的建议形成对比。",
+  "abstract_cn_src": "Standard optimal capital tax theory abstracts from modeling asset prices, making"
+ },
+ {
+  "doi": "10.3982/ecta23921",
+  "journal": "ECTA",
+  "title": "Coalitions in Repeated Games",
+  "authors": [
+   "S. Nageeb Ali",
+   "Ce Liu"
+  ],
+  "abstract": "This paper proposes a framework and solution concept for repeated coalitional behavior. We model history‐dependent schemes that use continuation promises and punishments to deter coalitions from blocking. We evaluate the effectiveness of these schemes with and without transferable utility, and apply the framework to study the implications of wage transparency in labor markets.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2193-2225",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "重复博弈中的联盟",
+  "abstract_cn": "本文为重复联盟行为提出了一个框架和解概念。我们构建依赖历史的方案，利用延续承诺与惩罚来阻止联盟进行阻挠。我们评估这些方案在存在可转移效用与不存在可转移效用情形下的有效性，并将该框架应用于研究劳动力市场中工资透明度的影响。",
+  "abstract_cn_src": "This paper proposes a framework and solution concept for repeated coalitional be"
  },
  {
   "doi": "10.3982/ecta23897",
@@ -7421,6 +7650,28 @@
   "abstract_cn_src": "Governments use their countries' economic strength from financial and trade rela"
  },
  {
+  "doi": "10.3982/ecta23194",
+  "journal": "ECTA",
+  "title": "Why Are the Wealthiest so Wealthy? New Longitudinal Empirical Evidence and Implications for Theories of Wealth Inequality",
+  "authors": [
+   "Joachim Hubmer",
+   "Elin Halvorsen",
+   "Sergio Salgado",
+   "Serdar Ozkan"
+  ],
+  "abstract": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian administrative panel data on wealth and income. Employing a novel budget‐constraint approach, we decompose the excess wealth of the top 0.1% households relative to the median between ages 45 and 64 into higher saving rates (36%), inheritances (31%), returns (28%), and labor income (5%). One‐quarter of the wealthiest—the “New Money”—start with negative wealth on average but accumulate rapidly through high labor income and exceptionally high saving rates and returns. The “Old Money” inherit substantial wealth and grow it through above‐average though more modest saving and returns. We use these dynamic facts to evaluate five standard wealth inequality models. Although these models match cross‐sectional wealth concentration, they fail to reproduce the distinct dynamics of New and Old Money. A heterogeneous entrepreneurship model with decreasing returns to scale technology and nonhomothetic preferences is consistent with the observed dynamics.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2117-2148",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "为什么最富有的人如此富有？新的纵向实证证据及其对财富不平等理论的启示",
+  "abstract_cn": "我们使用1993—2019年挪威财富与收入行政面板数据，研究财富不平等的生命周期动态。采用一种新的预算约束方法，我们将45—64岁之间前0.1%家庭相对于中位数家庭的超额财富分解为更高的储蓄率（36%）、继承（31%）、收益率（28%）和劳动收入（5%）。最富有群体中四分之一——即“New Money（新钱）”——平均而言以负财富起步，但通过高劳动收入以及异常高的储蓄率和收益率迅速积累财富。“Old Money（老钱）”继承大量财富，并通过高于平均水平但相对温和的储蓄率和收益率使财富增长。我们利用这些动态事实评估五个标准财富不平等模型。尽管这些模型能够匹配横截面财富集中度，但无法复现新钱与老钱的不同动态。一个具有规模报酬递减技术和非位似偏好的异质性企业家模型与观察到的动态相一致。",
+  "abstract_cn_src": "We study the lifecycle dynamics of wealth inequality using 1993–2019 Norwegian a"
+ },
+ {
   "doi": "10.3982/ecta23174",
   "journal": "ECTA",
   "title": "Identification in Instrumental Variables Models: The Central Role of Abadie's Kappa",
@@ -7520,6 +7771,26 @@
   "title_cn": "农业中多维学习的复杂性",
   "abstract_cn": "关于农业技术采纳的研究往往聚焦于单一投入、单一做法或单一技术组合，这在分析上有其用处，但可能忽视了许多农业决策所需的多维学习所涉及的复杂性。在肯尼亚，我们研究了农民在六个种植季中的动态学习（向自身经验学习和向他人学习）与采纳决策：我们随机邀请农民参加农艺研究试验，并在连续三个种植季中比较不同的投入组合。作为对试验的响应，尽管在接触试验后的多个种植季中并未出现正利润，采纳率仍稳步上升。技能水平高的农民试验最多，其诀窍知识增长迅速且快于他人，但代价是犯下新的错误。这些发现与一个理论模型相一致：该模型包含投入与做法决策的多维性，以及不同技能者从自身经验中学习的差异；其中，互补性意味着采纳某一投入需要找到如何重新优化其他维度的方法，这增加了采纳成本。",
   "abstract_cn_src": "Studies on agricultural technology adoption often focus on one input, practice, "
+ },
+ {
+  "doi": "10.3982/ecta22958",
+  "journal": "ECTA",
+  "title": "From Predictive Algorithms to the Automatic Generation of Anomalies",
+  "authors": [
+   "Sendhil Mullainathan",
+   "Ashesh Rambachan"
+  ],
+  "abstract": "How can we extract theoretical insights from machine learning algorithms? We take a familiar lesson: researchers often turn intuition into theoretical insight by constructing “anomalies”—specific examples highlighting hypothesized flaws in a theory, such as the Allais paradox. We develop procedures that replace researchers' intuitions with predictive algorithms: given a predictive algorithm and a theory, our procedures automatically generate anomalies for that theory. We illustrate our procedures by generating anomalies for expected utility theory. Based on a neural network that accurately predicts lottery choices, we recover known anomalies for expected utility theory and discover novel ones. In incentivized experiments, subjects violate expected utility theory on these algorithmically generated anomalies at rates similar to the Allais paradox and common ratio effect.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2025-2047",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "从预测算法到异常的自动生成",
+  "abstract_cn": "我们如何从机器学习算法中提取理论洞见？我们从一个熟悉的经验出发：研究者常常通过构造异常现象，即凸显某一理论中假定缺陷的具体例子，如阿莱悖论，将直觉转化为理论洞见。我们开发了一套程序，用预测算法替代研究者的直觉：给定一个预测算法和一个理论，我们的程序会自动为该理论生成异常现象。我们通过为期望效用理论生成异常现象来说明这些程序。基于一个能够准确预测彩票选择的神经网络，我们重现了期望效用理论的已知异常现象，并发现了新的异常现象。在激励实验中，受试者在这些由算法生成的异常现象上违反期望效用理论的比例，与阿莱悖论和共同比率效应下的相应比例相似。",
+  "abstract_cn_src": "How can we extract theoretical insights from machine learning algorithms? We tak"
  },
  {
   "doi": "10.3982/ecta22935",
@@ -7622,6 +7893,25 @@
   "title_cn": "工作场所残疾后的企业便利安排：劳动力市场影响及对补贴设计的启示",
   "abstract_cn": "本文研究工作场所残疾发生后企业提供便利决策对劳动力市场的影响，并评估其对企业补贴设计的含义。我们利用俄勒冈州一项工伤补偿（WC）项目，该项目向为工作场所残疾劳动者提供便利的企业发放工资补贴。借助丰富的行政数据和一次工资补贴政策变动，我们表明便利提供率会对补贴率作出反应，且获得便利会使一年后的就业和收入显著增加。为探讨福利含义，我们构建并估计了一个将便利视为人力资本投资形式的摩擦性劳动力市场模型。劳动者流动和WC中不完善的经验费率导致工作场所残疾后便利提供不足和劳动力市场结果无效率。反事实模拟表明，对便利提供进行补贴不仅改善了经历工作相关残疾的劳动者的长期劳动力市场结果，还为大多数劳动者带来福利收益。",
   "abstract_cn_src": "This paper studies the labor market impacts of firm accommodation decisions afte"
+ },
+ {
+  "doi": "10.3982/ecta22545",
+  "journal": "ECTA",
+  "title": "An Exact t ‐Test",
+  "authors": [
+   "Guillaume A. Pouliot"
+  ],
+  "abstract": "Multivariate linear regression and randomization‐based inference are two essential methods in statistics and econometrics. Nevertheless, the problem of producing a randomized test for the value of a single regression coefficient that is exactly valid when errors are exchangeable, and which is asymptotically valid for the best linear predictor, has remained elusive. In this paper, we produce a test that is exactly valid with exchangeable errors and which allows for general covariate designs; covariates may be continuous as well as discrete and may be correlated. The test is asymptotically valid when the errors are not exchangeable, in particular in the presence of conditional heteroskedasticity.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2297-2318",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "一个精确的 t 检验",
+  "abstract_cn": "多元线性回归与基于随机化的推断是统计学和计量经济学中的两种基本方法。然而，针对单个回归系数的取值构造一种在误差可交换时精确有效、且对最佳线性预测渐近有效的随机化检验，这一问题一直未能得到解决。本文构造了一个检验，在误差可交换时精确有效，并允许一般的协变量设计；协变量既可以是连续的，也可以是离散的，且可以相关。当误差不可交换时，该检验渐近有效，尤其是在存在条件异方差时。",
+  "abstract_cn_src": "Multivariate linear regression and randomization‐based inference are two essenti"
  },
  {
   "doi": "10.3982/ecta22542",
@@ -7747,6 +8037,45 @@
   "abstract_cn_src": "We develop a dynamic structural model of patent screening incorporating incentiv"
  },
  {
+  "doi": "10.3982/ecta22288",
+  "journal": "ECTA",
+  "title": "Two‐Sided Markets Shaped by Platform‐Guided Search",
+  "authors": [
+   "Kwok Hao Lee",
+   "Leon Musolff"
+  ],
+  "abstract": "This paper investigates concerns that vertically integrated platforms like Amazon steer demand toward their own offers via algorithmic prominence, potentially harming consumers. On Amazon, for each product, the Buybox prominence algorithm selects one seller to feature, influencing which offers consumers consider. Using novel Amazon sales and Buybox (prominence) data, we estimate a structural model capturing the effects of such algorithmic prominence on consumer choices, seller pricing, and entry. We find that the platform can indeed steer demand as 95% of consumers consider only the Buybox offer. The Buybox is highly price‐elastic (−21), but skews toward Amazon's own offers, which are featured as frequently as observably similar offers priced 5% cheaper. Still, as consumers prefer these offers, this skew does not amount to self‐preferencing in the sense of harming consumers: consumer surplus is roughly maximized at the estimated Amazon Buybox advantage, which balances higher prices against showing consumers their preferred offers.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2081-2115",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "平台引导搜索塑造的双边市场",
+  "abstract_cn": "本文考察如下担忧：像亚马逊这样纵向一体化的平台通过算法突出展示将需求引向自有报价，可能损害消费者。在亚马逊上，对于每个产品，Buybox 突出展示算法会选择一名卖家予以突出展示，从而影响消费者考虑哪些报价。利用新的亚马逊销售与 Buybox（突出展示）数据，我们估计一个结构模型，以刻画此类算法突出展示对消费者选择、卖家定价和进入的影响。我们发现，平台确实能够引导需求：95% 的消费者只考虑 Buybox 报价。Buybox 的价格弹性很高（−21），但会偏向亚马逊自有报价：这些报价被突出展示的频率，与可观测特征相似、价格低 5% 的报价相同。不过，由于消费者偏好这些报价，这种偏向并不构成损害消费者意义上的自我优待：消费者剩余在估计的亚马逊 Buybox 优势水平上大致实现最大化；该优势在较高价格与向消费者展示其更偏好的报价之间取得平衡。",
+  "abstract_cn_src": "This paper investigates concerns that vertically integrated platforms like Amazo"
+ },
+ {
+  "doi": "10.3982/ecta22276",
+  "journal": "ECTA",
+  "title": "Extreme Value Theory With Heterogeneous Agents",
+  "authors": [
+   "Sephorah Mangin"
+  ],
+  "abstract": "Extreme value processes feature in any economic model in which agents receive a number of draws from some distribution of values and we examine the behavior of the maximum value in the limit as the number of draws becomes large. This paper asks: Do the average outcomes of such processes change when different agents receive a different number of draws? To answer this, we allow the number of draws an agent receives from the underlying distribution of values (e.g., productivities, ideas, or utility shocks) to be given by a search technology , which reflects heterogeneity in the expected number of draws across different types of agents. We derive a new class of extreme value distributions that generalizes the three standard distributions (Fréchet, Gumbel, Weibull) by incorporating heterogeneity across agents. We generalize a result from Gabaix, Laibson, Li, Li, Resnick, and de Vries (2016) regarding extreme value outcomes and consider applications to aggregate productivity, markups, and social networks.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2149-2192",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "异质性经济主体下的极值理论",
+  "abstract_cn": "极值过程出现在任何如下经济模型中：经济主体从某一价值分布中抽取若干次，而我们考察抽取次数变得很大时最大值的极限行为。本文提出：当不同经济主体获得的抽取次数不同时，这类过程的平均结果是否会发生变化？为回答这一问题，我们允许经济主体从基础价值分布（例如生产率、创意或效用冲击）中获得的抽取次数由一种搜寻技术给定，该技术反映了不同类型经济主体在预期抽取次数上的异质性。我们推导出一类新的极值分布，它通过纳入经济主体间的异质性，推广了三种标准分布（Fréchet、Gumbel、Weibull）。我们推广了 Gabaix、Laibson、Li、Li、Resnick 和 de Vries（2016）关于极值结果的一个结果，并考虑其在总量生产率、加成率和社会网络中的应用。",
+  "abstract_cn_src": "Extreme value processes feature in any economic model in which agents receive a "
+ },
+ {
   "doi": "10.3982/ecta22160",
   "journal": "ECTA",
   "title": "An Experimental Evaluation of Deferred Acceptance: Evidence From Over 100 Army Officer Labor Markets",
@@ -7805,6 +8134,26 @@
   "title_cn": "经济增长与大企业的兴起",
   "abstract_cn": "我记录了企业规模分布的右尾随经济发展而系统性变厚。为解释这一事实，我构建了一个简约的思想搜索模型，其中总量增长与企业规模分布均为内生决定。该模型具有一条渐近平衡增长路径，沿该路径吉布拉特定律在每个时点均成立，且企业规模分布的右尾单调地趋近于齐普夫定律。该模型还意味着，偏向大企业的政策可以通过更好地利用思想搜索所产生的扩散外部性来提高福利。",
   "abstract_cn_src": "I document that the right tail of the firm size distribution systematically thic"
+ },
+ {
+  "doi": "10.3982/ecta22079",
+  "journal": "ECTA",
+  "title": "Informal Redistribution Through Work",
+  "authors": [
+   "Elisa Macchi",
+   "Jeremia Stalder"
+  ],
+  "abstract": "We investigate work as informal redistribution, leveraging field experiments and firm‐level survey data from Kampala, Uganda. Employers and workers consistently choose redistribution through work over cash transfers, revealing a willingness to pay for work. By randomizing work tasks—some designed to have zero marginal product—we find that production value does not explain these choices: employers pay for zero‐value work. These patterns are also inconsistent with other relational benefits, such as social image concerns or networking. Instead, motivations are normative. Experimental evidence reveals an internalized norm for redistribution through work rooted in incentive arguments on the demand side—as employers stop requiring work only when workers have verifiable emergencies—and in reciprocity and dignity from earning on the supply side. The norm shapes both the organization and measurement of production: failing to account for redistribution through work makes firms appear significantly larger and less productive than they are.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2263-2295",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "通过工作实现的非正规再分配",
+  "abstract_cn": "我们利用来自乌干达坎帕拉的实地实验和企业层面调查数据，考察作为非正式再分配的工作。雇主和工人始终选择通过工作进行再分配，而非现金转移支付，显示出为工作付费的意愿。通过随机分配工作任务——其中一些任务被设计为零边际产品——我们发现，生产价值并不能解释这些选择：雇主会为零价值的工作支付报酬。这些模式也与其他关系性收益不一致，例如社会形象关注或人脉拓展。相反，其动机是规范性的。实验证据揭示了一种内化的、通过工作进行再分配的规范，其需求侧根源在于激励论据——只有当工人存在可核实的紧急情况时，雇主才停止要求其工作——供给侧则源于劳动所得带来的互惠与尊严。该规范既塑造了生产的组织方式，也塑造了生产的测度方式：若未考虑通过工作进行的再分配，企业会显得规模显著更大、生产率显著更低。",
+  "abstract_cn_src": "We investigate work as informal redistribution, leveraging field experiments and"
  },
  {
   "doi": "10.3982/ecta22022",
@@ -7989,6 +8338,26 @@
   "abstract_cn_src": "We develop an optimal policy assignment rule that integrates two distinctive app"
  },
  {
+  "doi": "10.3982/ecta21141",
+  "journal": "ECTA",
+  "title": "Intermediate Input Substitutability",
+  "authors": [
+   "Alessandra Peter",
+   "Cian Ruane"
+  ],
+  "abstract": "We estimate long‐run elasticities of substitution between intermediate inputs for Indian manufacturing plants. India's trade liberalization in the early 1990s provides an ideal natural policy experiment, with permanent and heterogeneous tariff reductions inducing changes in relative prices which we use for identification. We find a high degree of substitutability at the plant‐level between 8 broad categories of material inputs, significantly above the Cobb–Douglas benchmark of 1. In contrast, when considering shorter time horizons or more transitory shocks to relative prices, we find evidence of much lower elasticities. Using our long‐run elasticities in a quantitative model, we find that misallocation of intermediate inputs causes a reduction in aggregate output of 29%–3.5 times larger relative to a standard calibration with complementary inputs.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "2049-2079",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "中间投入品替代性",
+  "abstract_cn": "我们估计了印度制造业工厂中间投入品之间的长期替代弹性。20世纪90年代初印度的贸易自由化提供了理想的自然政策实验：永久性且异质性的关税削减引起相对价格变化，我们利用这些变化进行识别。我们发现，在工厂层面，8大类材料投入品之间具有高度可替代性，显著高于 Cobb–Douglas 基准值1。相反，当考察较短时间跨度或更暂时性的相对价格冲击时，我们发现弹性要低得多的证据。将我们的长期弹性用于一个量化模型，我们发现中间投入品错配导致总产出下降29%，这一降幅比采用互补投入品的标准校准大3.5倍。",
+  "abstract_cn_src": "We estimate long‐run elasticities of substitution between intermediate inputs fo"
+ },
+ {
   "doi": "10.3982/ecta21097",
   "journal": "ECTA",
   "title": "Assortative Matching on Income",
@@ -8150,6 +8519,25 @@
   "title_cn": "适用于细分空间设定的空间经济学",
   "abstract_cn": "我们考察定量空间模型在用于研究本地经济结果的日益丰富的精细空间数据中的应用。在人们从大量潜在居住—工作地对中进行选择的细粒度情形中，观测到的结果部分反映了特质性选择。通过解析示例、蒙特卡洛模拟以及对社区就业繁荣的事件研究，我们表明，将观测份额与模型概率相等同的校准程序在这些高维情形中表现很差。对空间联系采用简约设定能够得到更好的反事实预测。为了量化个体决策中的特质性成分所引致的反事实结果不确定性，我们引入一个个体数量有限的定量空间模型。将该模型应用于亚马逊在纽约市拟建的第二总部可以发现，其对大多数社区预测的后果在个体特质性因素的不同实现之间差异很大。",
   "abstract_cn_src": "We examine the application of quantitative spatial models to the growing body of"
+ },
+ {
+  "doi": "10.3982/ecta19299",
+  "journal": "ECTA",
+  "title": "Production Function Estimation With Factor‐Augmenting Technology: An Application to Markups",
+  "authors": [
+   "Mert Demirer"
+  ],
+  "abstract": "I develop a new method for estimating production functions with labor‐augmenting technology and apply it to markup estimation. The method imposes limited parametric restrictions and generalizes prior approaches that rely on the CES production function. I first extend the canonical Olley–Pakes framework assumptions to multidimensional productivity and then develop an identification strategy based on a control variable approach and first‐order conditions. I use this method to estimate output elasticities and markups in manufacturing industries in the US and four developing countries. I find that neglecting labor‐augmenting productivity underestimates capital elasticity, overestimates variable input elasticity, and overestimates markups in all countries.",
+  "abstract_source": "crossref",
+  "volume": "94",
+  "issue": "6",
+  "pages": "1951-1990",
+  "online": "2026-01-01",
+  "print": "",
+  "first_seen": "2026-11-23",
+  "title_cn": "考虑要素增强型技术的生产函数估计：对加成率的应用",
+  "abstract_cn": "我提出一种新方法，用于估计包含劳动增强型技术的生产函数，并将其应用于加成率估计。该方法施加的参数约束较少，并推广了依赖 CES 生产函数的既有方法。我首先将经典 Olley–Pakes 框架的假设扩展到多维生产率，然后构建一种基于控制变量方法和一阶条件的识别策略。我使用该方法估计美国及四个发展中国家制造业的产出弹性和加成率。我发现，忽略劳动增强型生产率会低估资本弹性、高估可变投入弹性，并在所有国家高估加成率。",
+  "abstract_cn_src": "I develop a new method for estimating production functions with labor‐augmenting"
  },
  {
   "doi": "10.3982/ecta18759",
