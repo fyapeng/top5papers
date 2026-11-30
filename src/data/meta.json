@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-11-23 02:09 UTC",
+ "updated_at": "2026-11-30 03:06 UTC",
  "since": "2026-01-01",
  "journals": {
   "AER": {
@@ -12,11 +12,11 @@
   },
   "QJE": {
    "name": "Quarterly Journal of Economics",
-   "count": 71
+   "count": 74
   },
   "RES": {
    "name": "Review of Economic Studies",
-   "count": 215
+   "count": 220
   },
   "ECTA": {
    "name": "Econometrica",

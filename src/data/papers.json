@@ -1,5 +1,164 @@
 [
  {
+  "doi": "10.1093/restud/rdag130",
+  "journal": "RES",
+  "title": "Juking the Stats: Policing, Misreporting, and Policy Evaluation",
+  "authors": [
+   "Michael Gibilisco",
+   "Carlo M Horz"
+  ],
+  "abstract": "We analyze a game-theoretic model of crime and crime reporting to study the quality of crime statistics. An offender potentially engages in illicit behavior; an enforcer chooses effort and how to report outcomes. Because of signaling concerns, the enforcer may misreport. We show that multiple equilibria can exist and characterize when crime is under- or overreported. Increasing the enforcer’s costs of data manipulation can backfire, increasing misreporting in crime statistics. When calculating treatment effects of parameter changes, the effect on reported statistics will not equal the effect on true statistics, and the true effect can be under- or overestimated.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-26",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "操纵统计数据：警务、虚报与政策评估",
+  "abstract_cn": "我们分析一个关于犯罪与犯罪报告的博弈论模型，以研究犯罪统计数据的质量。犯罪者可能从事违法行为；执法者选择努力程度以及如何报告结果。由于信号传递方面的顾虑，执法者可能虚报。我们证明可能存在多重均衡，并刻画犯罪在何种情况下被低报或高报。提高执法者操纵数据的成本可能适得其反，反而增加犯罪统计数据中的虚报。在计算参数变化的处理效应时，对报告统计数据的影响将不等于对真实统计数据的影响，且真实效应可能被低估或高估。",
+  "abstract_cn_src": "We analyze a game-theoretic model of crime and crime reporting to study the qual"
+ },
+ {
+  "doi": "10.1093/qje/qjag056",
+  "journal": "QJE",
+  "title": "Firms’ Perceived Cost of Capital",
+  "authors": [
+   "Niels Joachim Gormsen",
+   "Kilian Huber"
+  ],
+  "abstract": "We analyze firms’ perceptions of their cost of capital using hand-collected data. The perceived cost of capital is associated with the allocation of capital across firms. In a model with inefficient financial markets, firms can maximize their current market value by setting their perceived cost of capital equal to the expected returns on their debt and equity. In the data, little variation in firms’ perceived cost of capital can be justified by variation in expected returns, suggesting that firms do not follow this market-value maximization benchmark. Alternatively, firms may aim to maximize their “fair value” corrected for financial market inefficiencies. In the data, a fair-value benchmark (based on the CAPM) can justify half the variation in the perceived cost of capital. However, most of the variation can be justified by the beliefs of financial analysts about expected returns. Using a quantitative model, we find that the observed distortions in the perceived cost of capital can substantially impact capital allocation and thereby reduce aggregate productivity.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-26",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "企业感知的资本成本",
+  "abstract_cn": "我们利用手工收集的数据分析企业对自身资本成本的感知。企业感知的资本成本与企业间的资本配置相关。在金融市场低效的模型中，企业可以通过将感知的资本成本设定为等于其债务和股权的预期收益率，来实现当前市场价值最大化。在数据中，企业感知资本成本的变动很少能由预期收益率的变动来解释，这表明企业并未遵循这一市值最大化基准。另一种可能是，企业旨在最大化经金融市场低效率修正后的“公允价值”。在数据中，基于 CAPM 的公允价值基准可以解释感知资本成本变动的一半。然而，绝大部分变动可以由金融分析师对预期收益率的信念来解释。通过一个定量模型，我们发现，企业感知资本成本中观察到的扭曲会显著影响资本配置，进而降低总量生产率。",
+  "abstract_cn_src": "We analyze firms’ perceptions of their cost of capital using hand-collected data"
+ },
+ {
+  "doi": "10.1093/restud/rdag132",
+  "journal": "RES",
+  "title": "The Labor Demand and Labor Supply Channels of Monetary Policy",
+  "authors": [
+   "Sebastian Graves",
+   "Christopher Huckfeldt",
+   "Eric T Swanson"
+  ],
+  "abstract": "Monetary policy is typically understood to affect employment through labor demand, with the role of labor supply receiving less consideration. We estimate the response of labor market flows to high-frequency changes in interest rates around FOMC announcements and Fed Chair speeches, and find that a contractionary monetary policy shock leads to a significant increase in labor supply: workers reduce the rate at which they quit jobs to nonemployment, and non-employed individuals increase their job-seeking behavior. These effects are quantitatively important: holding supply-driven labor market flows constant, the decline in employment from a contractionary monetary policy shock would be twice as large. To interpret our findings, we estimate a heterogeneous agent model with frictional labor markets and an active extensive margin of labor supply. The model rationalizes existing estimates of modest labor supply responses to idiosyncratic transfers with our new evidence of a large labor supply response to an aggregate shock.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-25",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "货币政策的劳动力需求与劳动力供给渠道",
+  "abstract_cn": "货币政策通常被认为通过劳动力需求影响就业，而对劳动力供给作用的考虑较少。我们估计了劳动力市场流动对围绕 FOMC 公告和美联储主席讲话的高频利率变化的反应，发现收缩性货币政策冲击会导致劳动力供给显著增加：劳动者从就业辞职进入非就业状态的比率下降，非就业个体增加求职行为。这些效应在数量上很重要：若保持供给驱动的劳动力市场流动不变，收缩性货币政策冲击导致的就业下降幅度将是原来的两倍。为解释我们的发现，我们估计了一个带有摩擦性劳动力市场和活跃的劳动力供给外延边际的异质性经济主体模型。该模型将与个体特异性转移支付下温和劳动力供给反应的现有估计，与我们对总量冲击下较大劳动力供给反应的新证据相协调。",
+  "abstract_cn_src": "Monetary policy is typically understood to affect employment through labor deman"
+ },
+ {
+  "doi": "10.1093/restud/rdag131",
+  "journal": "RES",
+  "title": "Fine Stratification of Survey Experiments",
+  "authors": [
+   "Max Cytrynbaum"
+  ],
+  "abstract": "This paper studies a two-stage model of experimentation, where the researcher first samples representative experimental participants from an eligible pool, then assigns each sampled unit to treatment or control, using matched k-tuples randomization at both stages. To implement such designs, we develop a fast algorithm for matching units into k-tuples for any k ≥ 2 and any dimension of covariates. By surveying 200 recent experimental working papers, we estimate that our algorithm newly enables multivariate fine stratification with provable match quality guarantees in about 48% of recent papers. We show that finely stratified sampling and assignment both nonparametrically reduce the variance of treatment effect estimation, with the gains from stratified sampling increasing in the size of the eligible pool and how well covariates predict treatment effect heterogeneity. We develop new inference methods that fully exploit the efficiency gains from both design stages, allowing researchers to report smaller standard errors if they designed a representative experiment. An application to nine published experiments quantifies the efficiency gains.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-25",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "调查实验的精细分层",
+  "abstract_cn": "本文研究一个两阶段实验模型：研究者首先从符合条件的样本池中抽取具有代表性的实验参与者，然后在两个阶段均采用匹配 k 元组随机化，将每个抽中的单元分配到处理组或控制组。为实施此类设计，我们开发了一种快速算法，可将单元匹配为 k 元组，适用于任意 k ≥ 2 以及任意协变量维数。通过调查 200 篇近期实验工作论文，我们估计，我们的算法使约 48% 的近期论文新近能够实现多变量精细分层，并具有可证明的匹配质量保证。我们表明，精细分层抽样和精细分层分配均以非参数方式降低处理效应估计的方差，且分层抽样带来的增益随合格样本池规模以及协变量对处理效应异质性的预测程度而增加。我们开发新的推断方法，充分利用两个设计阶段带来的效率增益，使研究者在设计了代表性实验时可以报告更小的标准误。对九项已发表实验的应用量化了效率增益。",
+  "abstract_cn_src": "This paper studies a two-stage model of experimentation, where the researcher fi"
+ },
+ {
+  "doi": "10.1093/qje/qjag061",
+  "journal": "QJE",
+  "title": "International Power",
+  "authors": [
+   "Ernest Liu",
+   "David Y Yang"
+  ],
+  "abstract": "An interconnected world increases economic efficiency while giving certain countries leverage over others. We aim to describe and understand international power stemming from trade. Using an illustrative model of trade with possibilities of bilateral disputes and ex-post hold-ups, we highlight that bilateral asymmetry in import dependence can be a source of power towards one another. We construct the model-implied measure of international power — asymmetric bilateral import dependence, weighted inversely by sectoral trade elasticities — across country pairs over the past 20 years. Combining this measure with comprehensive data on bilateral engagement events and a high-frequency measure of bilateral geopolitical relationships, we examine the consequences and strategic causes of international power. We present two main empirical results. First, increases in international power between countries — which raise the credibility of threats of trade disruptions — induce more bilateral engagement and negotiations. Second, evidence suggests that worsened geopolitical relationships — in anticipation of future disputes — prompt countries to build up greater international power through adjusting trade activities.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-25",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "国际权力",
+  "abstract_cn": "相互联系的世界提高了经济效率，同时也使某些国家获得对他国的杠杆。我们旨在描述和理解源于贸易的国际权力。借助一个包含双边争端和事后套牢可能性的贸易说明性模型，我们强调，进口依赖的双边不对称可以成为彼此施加权力的来源。我们构建了模型隐含的国际权力度量——非对称双边进口依赖，并以部门贸易弹性的倒数加权——覆盖过去20年间的国家配对。将这一度量与双边接触事件的综合数据以及双边地缘政治关系的高频度量相结合，我们考察国际权力的后果与战略成因。我们给出两个主要实证结果。第一，国家间国际权力的上升——这会提高贸易中断威胁的可信度——会引发更多双边接触与谈判。第二，证据表明，地缘政治关系恶化——出于对未来争端的预期——会促使各国通过调整贸易活动来积累更大的国际权力。",
+  "abstract_cn_src": "An interconnected world increases economic efficiency while giving certain count"
+ },
+ {
+  "doi": "10.1093/qje/qjag058",
+  "journal": "QJE",
+  "title": "Generative AI And Creative Goods: Market Expansion, Crowd-Out, and Copyright",
+  "authors": [
+   "Samuel G Goldberg",
+   "H Tai Lam"
+  ],
+  "abstract": "We study how generative artificial intelligence (GenAI) affects creative goods markets using data from a large stock images marketplace. In December 2022, the platform announced it would allow artists to sell GenAI-produced images, subject to two conditions: all GenAI images must be labeled, and GenAI would be prohibited in certain markets. We exploit this policy variation using a difference-in-differences design. We estimate a 136% increase in image production and 47% increase in active artists, accompanied by a 15% decline in non-GenAI production and 29% decline in non-GenAI active artists. On the demand side, total sales increase by 82%, but non-GenAI sales fall by 28% and non-GenAI sales rates decline by 3 percentage points. We use image embeddings to develop novel measures of image quality, characteristics, and market composition. We find that quality (measured as predicted sales probability) increases by 9 percentage points overall and 2 percentage points for non-GenAI content, suggesting low-quality non-GenAI artists exit. Our product characteristic measures indicate that GenAI production is heavily concentrated in characteristic space, potentially limiting the value of these images to the market. Non-GenAI production responds to GenAI by differentiating into niches. We discuss implications for copyright policy and the longer-run sustainability of original creative work.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-24",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "生成式人工智能与创意产品：市场扩张、挤出与版权",
+  "abstract_cn": "我们使用一个大型图库图片市场的数据，研究生成式人工智能（GenAI）如何影响创意商品市场。2022 年 12 月，该平台宣布允许艺术家销售 GenAI 生成的图片，但须满足两个条件：所有 GenAI 图片都必须标注，且在某些市场禁止使用 GenAI。我们利用这一政策变化，采用双重差分设计。我们估计图片生产增长 136%，活跃艺术家增长 47%，同时非 GenAI 生产下降 15%，非 GenAI 活跃艺术家下降 29%。在需求侧，总销售额增长 82%，但非 GenAI 销售额下降 28%，非 GenAI 销售率下降 3 个百分点。我们使用图像嵌入来构建图像质量、特征和市场构成的新测度。我们发现，质量（以预测销售概率衡量）总体提高 9 个百分点，非 GenAI 内容提高 2 个百分点，这表明低质量的非 GenAI 艺术家退出。我们的产品特征指标表明，GenAI 生产高度集中于特征空间，这可能限制这些图片对市场的价值。非 GenAI 生产通过向利基市场进行差异化来应对 GenAI。我们讨论了这对版权政策以及原创创意作品长期可持续性的启示。",
+  "abstract_cn_src": "We study how generative artificial intelligence (GenAI) affects creative goods m"
+ },
+ {
+  "doi": "10.1093/restud/rdag129",
+  "journal": "RES",
+  "title": "Limits of Disclosure in Search Markets",
+  "authors": [
+   "Raphael Boleslavsky",
+   "Silvana Krasteva"
+  ],
+  "abstract": "This paper examines competitive information disclosure in search markets with a mix of selective consumers, who search costlessly, and casual consumers, who incur positive search costs. Selective consumers incentivize truthful disclosure; casual consumers, concealment. With both types, the equilibrium features partial disclosure, which persists despite intense competition. Casual consumers may search actively, but only in small markets. While selective consumers benefit from increased competition, casual consumers may be harmed. Changes in search costs have non-monotone effects: the equilibrium approaches full disclosure as the cost approaches zero or the mean valuation. When costs are high, further increases raise equilibrium informativeness and the welfare of selective consumers, while reducing the welfare of casual consumers.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-23",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "搜寻市场中信息披露的限度",
+  "abstract_cn": "本文考察搜索市场中的竞争性信息披露，市场中混合存在无成本搜索的选择性消费者和承担正搜索成本的随意型消费者。选择性消费者激励真实披露；随意型消费者则激励隐瞒。当两类消费者同时存在时，均衡表现为部分披露，且尽管竞争激烈，这种部分披露仍会持续。随意型消费者可能积极搜索，但仅在小规模市场中如此。选择性消费者从竞争加剧中受益，而随意型消费者可能受到损害。搜索成本的变化具有非单调效应：当成本趋近于零或趋近于平均估值时，均衡趋近于完全披露。当成本较高时，成本进一步上升会提高均衡信息含量以及选择性消费者的福利，同时降低随意型消费者的福利。",
+  "abstract_cn_src": "This paper examines competitive information disclosure in search markets with a "
+ },
+ {
+  "doi": "10.1093/restud/rdag127",
+  "journal": "RES",
+  "title": "Taxing Homeowners Who Can't or Won't Borrow",
+  "authors": [
+   "Francis Wong"
+  ],
+  "abstract": "Using high-frequency administrative data covering millions of US homeowners, I document three novel facts about homeowner responses to property tax increases driven by rising home values. First, non-migrating homeowners cut consumption, exhibit financial distress, and do not borrow against their higher home values. Second, heterogeneity analysis shows that consumption responses do not vary by liquidity, consistent with savings target behavior. In contrast, distress responses are concentrated among liquidity-constrained homeowners. Many homeowners report being debt averse and therefore unwilling to borrow in order to avoid illiquidity and distress. Third, tax hikes induce migration—partly by displacing illiquid homeowners—but do not accelerate neighborhood change. A simple welfare framework reveals that the largest costs of property taxes arise from financial distress, suggesting welfare gains from policies that limit taxes for liquidity-constrained households.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-23",
+  "print": "",
+  "first_seen": "2026-11-30",
+  "title_cn": "对无法或不愿借款的房主征税",
+  "abstract_cn": "利用覆盖数百万美国房主的高频行政数据，我记录了房主对由房价上涨推动的房产税增加作出反应的三个新事实。第一，未迁移的房主削减消费、出现财务困境，并且不以其更高的房屋价值为抵押借款。第二，异质性分析表明，消费反应不随流动性而变化，这与储蓄目标行为一致。相比之下，财务困境反应集中于流动性受限的房主。许多房主自报厌恶债务，因此不愿借款以避免流动性不足和财务困境。第三，增税会引发迁移——部分是通过迫使流动性不足的房主搬离——但不会加速社区变化。一个简单的福利框架表明，房产税的最大成本来自财务困境，这表明限制流动性受限家庭税负的政策会带来福利收益。",
+  "abstract_cn_src": "Using high-frequency administrative data covering millions of US homeowners, I d"
+ },
+ {
   "doi": "10.1086/745091",
   "journal": "JPE",
   "title": "Deterrence or Backlash? Arrests and the Dynamics of Domestic Violence",
@@ -243,7 +402,7 @@
   "authors": [
    "Lingxuan Wu"
   ],
-  "abstract": "What determines demand elasticities and markups in production networks, where firms' demand and pricing are interdependent? I propose competition in markups, an equilibrium concept in which firms choose markups, taking other firms' markups as given. In partial equilibrium with vertical structures, it links upstream demand elasticities to downstream characteristics without backward induction and ties pass-through to the curvature of final demand. In general equilibrium with arbitrary industry networks, it microfounds firms' demand elasticities and markups through their within-industry market shares and four industry-level network statistics---cycle, substitution in production, substitution in consumption, and consumer-price impact. Empirical analysis of Compustat firms from 1997 to 2019 confirms the predicted variation of industry demand elasticities and firm markups. Relative to an exogenous-markup benchmark, endogenous markups dampen the aggregate TFP impact of a productivity shock to an industry's largest firm by 6% for the median industry, and by up to 48% across industries.",
+  "abstract": "What determines demand elasticities and markups in production networks, where firms’ demand and pricing are interdependent? I propose competition in markups, an equilibrium concept in which firms choose markups, taking other firms’ markups as given. In partial equilibrium with vertical structures, it links upstream demand elasticities to downstream characteristics without backward induction and ties pass-through to the curvature of final demand. In general equilibrium with arbitrary industry networks, it microfounds firms’ demand elasticities and markups through their within-industry market shares and four industry-level network statistics—cycle, substitution in production, substitution in consumption, and consumer-price impact. Empirical analysis of Compustat firms from 1997 to 2019 confirms the predicted variation of industry demand elasticities and firm markups. Relative to an exogenous-markup benchmark, endogenous markups dampen the aggregate total factor productivity impact of a productivity shock to an industry’s largest firm by 6% for the median industry, and by up to 48% across industries.",
   "abstract_source": "crossref",
   "volume": "",
   "issue": "",
@@ -845,7 +1004,7 @@
   "authors": [
    "Tymon Słoczyński"
   ],
-  "abstract": "In this paper I revisit the interpretation of the linear instrumental variables (IV) estimand as a weighted average of conditional local average treatment effects (LATEs). I focus on a situation in which additional covariates are required for identification while the reduced-form and first-stage regressions may be misspecified due to an implicit homogeneity restriction on the effects of the instrument. I show that the weights on some conditional LATEs are negative and the IV estimand is no longer interpretable as a causal effect under a weaker version of monotonicity, i.e. when there are compliers but no defiers at some covariate values and defiers but no compliers elsewhere. The problem of negative weights disappears in the interacted specification of Angrist and Imbens (I1995), which avoids misspecification and seems to be underused in applied work. I illustrate my findings in an application to the causal effects of pretrial detention on case outcomes. In this setting, I reject the stronger version of monotonicity, demonstrate that the interacted instruments are sufficiently strong for consistent estimation using the jackknife methodology, and present several estimates that are economically and statistically different, depending on whether the interacted instruments are used.",
+  "abstract": "In this paper, I revisit the interpretation of the linear instrumental variables (IV) estimand as a weighted average of conditional local average treatment effects (LATEs). I focus on a situation in which additional covariates are required for identification while the reduced-form and first-stage regressions may be misspecified due to an implicit homogeneity restriction on the effects of the instrument. I show that the weights on some conditional LATEs are negative and the IV estimand is no longer interpretable as a causal effect under a weaker version of monotonicity, i.e. when there are compliers but no defiers at some covariate values and defiers but no compliers elsewhere. The problem of negative weights disappears in the interacted specification of Angrist and Imbens (“Two-Stage Least Squares Estimation of Average Causal Effects in Models with Variable Treatment Intensity”, Journal of the American Statistical Association, 90 (1995), 431–442), which avoids misspecification and seems to be underused in applied work. I illustrate my findings in an application to the causal effects of pretrial detention on case outcomes. In this setting, I reject the stronger version of monotonicity, demonstrate that the interacted instruments are sufficiently strong for consistent estimation using the jackknife methodology, and present several estimates that are economically and statistically different, depending on whether the interacted instruments are used.",
   "abstract_source": "crossref",
   "volume": "",
   "issue": "",
@@ -854,8 +1013,8 @@
   "print": "",
   "first_seen": "2026-10-24",
   "title_cn": "我们何时应（不）将线性IV估计量解释为LATE？",
-  "abstract_cn": "本文重新审视将线性工具变量（IV）估计量解释为条件局部平均处理效应（LATE）加权平均的做法。我关注的情形是：识别需要额外的协变量，而简化式与第一阶段回归可能因对工具变量效应施加了隐含的同质性限制而出现错误设定。我表明，在此情形下部分条件 LATE 的权重为负，且在较弱版本的单调性下——即某些协变量取值处存在依从者但无违抗者、而另一些取值处存在违抗者但无依从者——IV 估计量不再可解释为因果效应。负权重问题在 Angrist 和 Imbens（1995）的交互设定中消失，该设定避免了错误设定，但在应用研究中似乎使用不足。我以审前羁押对案件结果的因果效应为应用场景来说明上述发现。在该设定中，我拒绝了较强版本的单调性，证明交互工具变量在使用 jackknife 方法进行一致估计时足够强，并给出了若干在经济和统计上存在差异的估计结果，其差异取决于是否使用交互工具变量。",
-  "abstract_cn_src": "In this paper I revisit the interpretation of the linear instrumental variables "
+  "abstract_cn": "在本文中，我重新审视将线性工具变量（IV）估计目标解释为条件局部平均处理效应（LATEs）加权平均的做法。我关注这样一种情形：识别需要额外的协变量，而简约式与第一阶段回归可能因对工具变量效应的隐含同质性约束而存在错误设定。我表明，在较弱版本的单调性下，某些条件 LATE 的权重为负，IV 估计目标不再可解释为因果效应；也就是说，在某些协变量取值上存在依从者但没有违背者，而在另一些取值上存在违背者但没有依从者。负权重问题在 Angrist 和 Imbens（《处理强度可变模型中平均因果效应的两阶段最小二乘估计》，Journal of the American Statistical Association，90（1995），431–442）的交互项设定中消失，该设定避免了错误设定，但在应用研究中似乎使用不足。我以审前羁押对案件结果的因果效应为例说明我的发现。在这一情境中，我拒绝了较强版本的单调性，证明使用 jackknife 方法时交互工具变量足够强以支持一致估计，并给出若干估计结果；这些估计在经济和统计上存在差异，取决于是否使用交互工具变量。",
+  "abstract_cn_src": "In this paper, I revisit the interpretation of the linear instrumental variables"
  },
  {
   "doi": "10.1086/744577",
@@ -1885,7 +2044,7 @@
   "journal": "JPE",
   "title": "Not Learning from Others",
   "authors": [
-   "John Conlon",
+   "John J. Conlon",
    "Malavika Mani",
    "Gautam Rao",
    "Matthew Ridley",
@@ -1895,7 +2054,7 @@
   "abstract_source": "openalex",
   "volume": "",
   "issue": "",
-  "pages": "",
+  "pages": "000-000",
   "online": "2026-08-31",
   "print": "",
   "first_seen": "2026-10-24",
@@ -1954,7 +2113,7 @@
   "abstract_source": "",
   "volume": "",
   "issue": "",
-  "pages": "",
+  "pages": "000-000",
   "online": "2026-08-31",
   "print": "",
   "first_seen": "2026-10-24",
@@ -2856,7 +3015,7 @@
  {
   "doi": "10.1086/743334",
   "journal": "JPE",
-  "title": "The Economic Dynamics of City Structure: Evidence from Hiroshima's Recovery",
+  "title": "The Economic Dynamics of City Structure: Evidence from Hiroshima’s Recovery",
   "authors": [
    "Kohei Takeda",
    "Atsushi Yamagishi"
@@ -2865,7 +3024,7 @@
   "abstract_source": "openalex",
   "volume": "",
   "issue": "",
-  "pages": "",
+  "pages": "000-000",
   "online": "2026-07-31",
   "print": "",
   "first_seen": "2026-10-24",
