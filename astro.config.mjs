@@ -1,7 +1,6 @@
 import { defineConfig } from "astro/config";
 
 export default defineConfig({
-  site: "https://fyapeng.com",
-  base: "/top5papers",
+  site: "https://top5papers.fyapeng.com",
   output: "static",
 });

@@ -53,7 +53,7 @@ NON_RESEARCH = re.compile(
     re.I,
 )
 
-UA = {"User-Agent": "top5papers (https://fyapeng.com/top5papers/)"}
+UA = {"User-Agent": "top5papers (https://top5papers.fyapeng.com/)"}
 session = requests.Session()
 session.headers.update(UA)
 

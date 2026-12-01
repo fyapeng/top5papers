@@ -1,6 +1,6 @@
 # top5papers
 
-五大经济学期刊（AER、JPE、QJE、REStud、Econometrica）最新论文的中文导读，发布在 <https://fyapeng.com/top5papers/>。与 NBER Weekly（`fyapeng/nber`）相互独立。
+五大经济学期刊（AER、JPE、QJE、REStud、Econometrica）最新论文的中文导读，发布在 <https://top5papers.fyapeng.com/>。与 NBER Weekly（`fyapeng/nber`）相互独立。
 
 ## 数据来源
 
@@ -26,7 +26,7 @@ python -m venv .venv
 .venv\Scripts\python scripts\update.py              # 默认回看 45 天内新建或更新的记录；首次运行补齐整个窗口
 .venv\Scripts\python scripts\update.py --no-translate
 npm install
-npm run dev                                         # http://localhost:4321/top5papers/
+npm run dev                                         # http://localhost:4321/
 ```
 
 密钥放在不进 git 的 `.env`（格式见 `.env.example`），或设为环境变量：`OPENALEX_API_KEY`、`DEEPSEEK_API_KEY`、可选 `DEEPSEEK_MODEL`（默认 deepseek-chat）。
