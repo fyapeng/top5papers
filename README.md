@@ -1,6 +1,6 @@
 # top5papers
 
-五大经济学期刊（AER、JPE、QJE、REStud、Econometrica）最新论文的中文导读，发布在 <https://top5papers.fyapeng.com/>。与 NBER Weekly（`fyapeng/nber`）相互独立。
+五大经济学期刊（AER、JPE、QJE、REStud、Econometrica）最新论文的中文导读，发布在 <https://top5papers.sencium.org/>。与 NBER Weekly（`fyapeng/nber`）相互独立。
 
 ## 数据来源
 
