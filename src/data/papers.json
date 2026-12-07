@@ -1,5 +1,318 @@
 [
  {
+  "doi": "10.1257/aer.20251956",
+  "journal": "AER",
+  "title": "Predictably Unpredictable Inspections",
+  "authors": [
+   "Ashvin Gandhi",
+   "Andrew Olenski",
+   "Maggie Shi"
+  ],
+  "abstract": "Inspections are a common tool for acquiring information and incentivizing compliance. Though typically unannounced, they often follow a predictable schedule. We study how this predictability shapes firm effort and patient outcomes in US nursing homes. Nursing homes “slack” in the low-risk period following an inspection and ramp up effort as their next inspection approaches. Patient survival mirrors this pattern, suggesting meaningful consequences for care quality. We embed these estimates in a dynamic model capturing how inspection regimes incentivize effort and reveal quality. Unpredictability induces as much additional effort as increasing inspection frequency by 10 percent, with minimal loss of informational value. (JEL D82, D83, I11, I18, L84, L88)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4399-4436",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "可预测的不可预测检查",
+  "abstract_cn": "检查是获取信息和激励合规的常用工具。尽管检查通常不预先通知，但往往遵循可预测的时间安排。我们研究这种可预测性如何影响美国养老院的机构努力和患者结局。养老院在检查后的低风险期出现松懈，并随着下一次检查临近而加大努力。患者生存率也呈现相同模式，表明这对护理质量具有实质性影响。我们将这些估计嵌入一个动态模型，该模型刻画检查制度如何激励努力并揭示质量。不可预测性所引致的额外努力，相当于将检查频率提高 10%，而信息价值的损失极小。（JEL D82, D83, I11, I18, L84, L88）",
+  "abstract_cn_src": "Inspections are a common tool for acquiring information and incentivizing compli"
+ },
+ {
+  "doi": "10.1257/aer.20250446",
+  "journal": "AER",
+  "title": "The Inflation Accelerator",
+  "authors": [
+   "Andres Blanco",
+   "Corina Boar",
+   "Callum Jones",
+   "Virgiliu Midrigan"
+  ],
+  "abstract": "We develop a tractable sticky price model where the fraction of price changes evolves endogenously over time and increases with inflation, consistent with the evidence. Assuming firms sell multiple products and choose how many—but not which—prices to adjust each period, our model admits exact aggregation and reduces to a single-equation extension of the Calvo model. The model features a powerful inflation accelerator—a feedback loop between inflation and the fraction of price changes—which significantly increases the slope of the Phillips curve during periods of high inflation. (JEL E23, E31, E32, E43, E52)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4359-4398",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "通胀加速器",
+  "abstract_cn": "我们构建了一个易处理的粘性价格模型，其中价格变动的比例随时间内生演化，并随通胀上升而增加，与经验证据一致。假设企业销售多种产品，并选择每期调整多少（而非哪些）价格，我们的模型允许精确加总，并简化为 Calvo 模型的单方程扩展。该模型具有强有力的通胀加速器——通胀与价格变动比例之间的反馈回路——它在高通胀时期显著提高了菲利普斯曲线的斜率。（JEL E23, E31, E32, E43, E52）",
+  "abstract_cn_src": "We develop a tractable sticky price model where the fraction of price changes ev"
+ },
+ {
+  "doi": "10.1257/aer.20241283",
+  "journal": "AER",
+  "title": "Disentangling Exploration from Exploitation",
+  "authors": [
+   "Alessandro Lizzeri",
+   "Eran Shmaya",
+   "Leeat Yariv"
+  ],
+  "abstract": "Starting from Robbins (1952), the literature on experimentation via multi-armed bandits has wed exploration and exploitation. Nonetheless, in many applications, agents’ exploration and exploitation need not be intertwined. A policymaker may assess new policies different from the status quo; an investor may evaluate projects outside her portfolio. We characterize the optimal experimentation policy when exploration and exploitation are disentangled in the case of Poisson bandits with fully revealing news, considering news structures that allow both good and bad news. The optimal policy features complete learning asymptotically, exhibits lots of persistence, but cannot be identified by an index à la Gittins. (JEL C61, D81, D82, D83)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4557-4602",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "区分探索与利用",
+  "abstract_cn": "自 Robbins（1952）以来，关于通过多臂老虎机进行实验的文献将探索与利用紧密结合在一起。然而，在许多应用中，经济主体的探索与利用未必需要相互交织。政策制定者可能评估不同于现状的新政策；投资者可能评估其投资组合之外的项目。我们在具有完全揭示性消息的泊松老虎机情形下，刻画探索与利用相分离时的最优实验政策，并考虑同时允许好消息和坏消息的消息结构。最优政策具有渐近完全学习特征，表现出很强的持续性，但无法通过 Gittins 式指数来识别。（JEL C61, D81, D82, D83）",
+  "abstract_cn_src": "Starting from Robbins (1952), the literature on experimentation via multi-armed "
+ },
+ {
+  "doi": "10.1257/aer.20241072",
+  "journal": "AER",
+  "title": "Default and Interest Rate Shocks: Renegotiation Matters",
+  "authors": [
+   "Victor Almeida",
+   "Carlos Esquivel",
+   "Timothy J. Kehoe",
+   "Juan Pablo Nicolini"
+  ],
+  "abstract": "We develop a sovereign default model with debt renegotiation in which interest rate shocks affect default incentives through two mechanisms. Under the standard mechanism, higher interest rates tighten the government's budget constraint. Under the renegotiation mechanism, higher rates increase lenders’ opportunity cost of holding delinquent debt, which makes lenders accept larger haircuts and makes default more attractive for the government. We argue that our novel renegotiation mechanism reconciles standard sovereign default models with the narrative that the sharp increase in the real interest rate in the United States was a relevant factor in the defaults of the early 1980s. (JEL E43, E44, F34, G21, G28, O16, O19)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4603-4634",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "违约与利率冲击：重新谈判至关重要",
+  "abstract_cn": "我们构建了一个包含债务重新谈判的主权违约模型。在该模型中，利率冲击通过两种机制影响违约激励。在标准机制下，更高的利率收紧政府预算约束。在重新谈判机制下，更高的利率提高贷款人持有拖欠债务的机会成本，使贷款人接受更大的债务减记，并使违约对政府更具吸引力。我们认为，我们提出的新重新谈判机制使标准主权违约模型与以下叙事相协调：美国实际利率的急剧上升是1980年代初违约的一个相关因素。（JEL E43, E44, F34, G21, G28, O16, O19）",
+  "abstract_cn_src": "We develop a sovereign default model with debt renegotiation in which interest r"
+ },
+ {
+  "doi": "10.1257/aer.20240699",
+  "journal": "AER",
+  "title": "Generalized Double Auctions: Maximizing Welfare Guarantees in Bilateral Trade",
+  "authors": [
+   "Wanchang Zhang"
+  ],
+  "abstract": "This paper studies robust mechanism design in bilateral trade under limited information. I introduce a new class of mechanisms in which the buyer and seller submit a bid and an ask, and trade occurs when the bid-ask difference exceeds a random spread drawn from a publicly known distribution. Conditional on trade, the asset is sold at the midpoint price, and each trader pays the same commission, which depends on the bid-ask difference through a function determined by the random spread distribution. I show that these mechanisms, termed generalized double auctions, are strategy proof and include both welfare-guarantee-maximizing and profit-guarantee-maximizing mechanisms. (JEL C72, D44, D82, D83)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4484-4521",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "广义双向拍卖：最大化双边交易中的福利保证",
+  "abstract_cn": "本文研究有限信息下双边交易中的稳健机制设计。我引入一类新机制：买方和卖方分别提交买价和卖价，当买卖价差超过从公开已知分布中抽取的随机价差时，交易发生。以交易发生为条件，资产按中间价出售，且每个交易者支付相同的佣金；该佣金通过一个由随机价差分布决定的函数依赖于买卖价差。我证明，这些被称为广义双重拍卖的机制满足策略防伪性，并且既包括福利保证最大化机制，也包括利润保证最大化机制。（JEL C72, D44, D82, D83）",
+  "abstract_cn_src": "This paper studies robust mechanism design in bilateral trade under limited info"
+ },
+ {
+  "doi": "10.1257/aer.20240338",
+  "journal": "AER",
+  "title": "Optimal Monetary Policy during a Cost of Living Crisis",
+  "authors": [
+   "Alan Olivi",
+   "Vincent Sterk",
+   "Dajana Xhani"
+  ],
+  "abstract": "How should monetary policy respond to sectoral shocks in a world where consumption baskets vary systematically across households? We present a multisector New Keynesian model with generalized, nonhomothetic preferences and inequality. The output gap is governed by a marginal consumer price index (MCPI) rather than the regular CPI. Policy trade-offs are shaped by a novel wedge in the New Keynesian Phillips curve (NKPC). Analytical results and quantitative simulations show that, following negative shocks to necessity sectors, the NKPC is shifted upward, increasing CPI inflation but decreasing the output gap. We find that the optimal policy response is relatively accommodative. (JEL D31, E12, E21, E23, E31, E52, E58)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4738-4768",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "生活成本危机期间的最优货币政策",
+  "abstract_cn": "当家庭消费篮子存在系统性差异时，货币政策应如何应对部门冲击？我们构建了一个包含广义非位似偏好与不平等的多部门新凯恩斯模型。产出缺口由边际消费者价格指数（MCPI）而非常规CPI决定。政策权衡受新凯恩斯菲利普斯曲线（NKPC）中一个新楔子的影响。解析结果与定量模拟表明，在必需品部门遭受负向冲击后，NKPC向上移动，推高CPI通胀但压低产出缺口。我们发现，最优政策应对相对宽松。（JEL D31, E12, E21, E23, E31, E52, E58）",
+  "abstract_cn_src": "How should monetary policy respond to sectoral shocks in a world where consumpti"
+ },
+ {
+  "doi": "10.1257/aer.20240168",
+  "journal": "AER",
+  "title": "Investment, Emissions, and Reliability in Electricity Markets",
+  "authors": [
+   "Jonathan T. Elliott"
+  ],
+  "abstract": "This paper explores how to reduce emissions from electricity generation while preventing blackouts. Wind and solar are zero-emissions but intermittent, which can lead to blackouts if the entry of renewables causes more reliable power plants to retire. I build a structural dynamic oligopoly model of investment in generators of different energy sources. Using data from Western Australia, I show that a combination of carbon taxes and capacity subsidies substantially reduces emissions while keeping reliable generators from retiring, thereby maintaining a low risk of blackouts. I also explore the impact of renewable subsidies and storage. (JEL D43, H23, L94, L98, Q42, Q48, Q54)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4699-4737",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "电力市场中的投资、排放与可靠性",
+  "abstract_cn": "本文探讨如何在防止停电的同时降低发电排放。风电和太阳能是零排放的，但具有间歇性；如果可再生能源的进入导致更可靠的电厂退役，就可能引发停电。本文构建了一个关于不同能源类型发电机组投资的结构性动态寡头垄断模型。基于西澳大利亚州的数据，本文表明，碳税与容量补贴的组合能大幅降低排放，同时使可靠发电机组不退役，从而将停电风险维持在较低水平。本文还考察了可再生能源补贴与储能的影响。（JEL D43, H23, L94, L98, Q42, Q48, Q54）",
+  "abstract_cn_src": "This paper explores how to reduce emissions from electricity generation while pr"
+ },
+ {
+  "doi": "10.1257/aer.20240137",
+  "journal": "AER",
+  "title": "Difference-in-Differences with a Continuous Treatment",
+  "authors": [
+   "Brantly Callaway",
+   "Andrew Goodman-Bacon",
+   "Pedro H. C. Sant’Anna"
+  ],
+  "abstract": "This paper analyzes difference-in-differences designs with a continuous treatment. We show that treatment-on-the-treated parameters are identified under a parallel trends assumption analogous to the binary treatment case. However, comparing these parameters across treatments is challenging because parallel trends does not rule out selection on treated outcomes. We discuss alternative, typically stronger, assumptions that eliminate selection bias. We show that popular two-way fixed effects estimands admit multiple interpretations, depending on the underlying causal building block, all having important limitations as meaningful summaries of treatment effects. Finally, we introduce estimation procedures that avoid these drawbacks and demonstrate them in an empirical application. (JEL C14, C21, C23, D33, I13, I18)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4437-4483",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "连续干预下的双重差分",
+  "abstract_cn": "本文分析具有连续处理的双重差分设计。我们表明，在与二元处理情形类似的平行趋势假设下，可以识别处理组处理效应参数。然而，在不同处理之间比较这些参数颇具挑战，因为平行趋势并不能排除基于处理组结果的选择。我们讨论消除选择偏差的替代性假设，这些假设通常更强。我们表明，常用的双向固定效应估计目标可以有多种解释，具体取决于其背后的因果构成要素；作为处理效应的有意义的概括，这些解释都具有重要局限。最后，我们提出避免这些缺陷的估计程序，并在一个实证应用中加以展示。（JEL C14, C21, C23, D33, I13, I18）",
+  "abstract_cn_src": "This paper analyzes difference-in-differences designs with a continuous treatmen"
+ },
+ {
+  "doi": "10.1257/aer.20231717",
+  "journal": "AER",
+  "title": "Patient Costs and Physicians’ Information",
+  "authors": [
+   "Michael J. Dickstein",
+   "Jihye Jeon",
+   "Eduardo Morales"
+  ],
+  "abstract": "Health plans in the United States increasingly use cost sharing to steer demand for prescription drugs. However, the effectiveness of these incentives depends both on physicians’ price sensitivity and their knowledge of patient costs. We employ a moment inequality model to identify physician preferences without fully specifying their information. Applying this model to diabetes care, we find that physicians generally lack detailed price information and are more price sensitive than full-information models imply. We also identify substantial heterogeneity in preferences and information by physician training, suggesting a benefit from targeted information interventions. (JEL D83, I11, I12, I18, J44)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4522-4556",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "患者成本与医生的信息",
+  "abstract_cn": "美国健康保险计划越来越多地使用费用分担来引导处方药需求。然而，这些激励措施的有效性既取决于医生对价格的敏感性，也取决于医生对患者费用的了解程度。我们采用矩不等式模型，在不完全设定医生信息的情况下识别医生偏好。将该模型应用于糖尿病诊疗后，我们发现医生通常缺乏详细的价格信息，并且其价格敏感性高于完全信息模型所隐含的水平。我们还发现，医生的偏好和信息因其培训背景而存在显著异质性，这表明有针对性的信息干预可能带来收益。（JEL D83, I11, I12, I18, J44）",
+  "abstract_cn_src": "Health plans in the United States increasingly use cost sharing to steer demand "
+ },
+ {
+  "doi": "10.1257/aer.20231366",
+  "journal": "AER",
+  "title": "Validating Hospital Quality Indicators and the Causal Effect of Hospital Closures",
+  "authors": [
+   "Amitabh Chandra",
+   "Maurice Dalton",
+   "Douglas O. Staiger"
+  ],
+  "abstract": "We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over 30 million patients admitted with five common diagnoses, we find that hospital quality indicators overstate the causal impact of hospitals on mortality and readmission rates by less than 10 percent but overstate hospital impacts on inpatient cost and length of stay by closer to 40 percent. On average, hospital closures reduce patient mortality by shifting patients to higher-quality hospitals, but the effect varies widely. (JEL C43, G33, I11, I12, I18, L15)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4635-4672",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "医院质量指标验证与医院关闭的因果效应",
+  "abstract_cn": "我们利用医院关闭事件——这些事件将大量患者重新分配到不同质量的医院——评估常用医院质量指标的有效性。基于 Medicare 超过20年、逾3000万名因五种常见诊断入院的患者的理赔数据，我们发现医院质量指标对医院给死亡率和再入院率带来的因果影响的高估幅度不足10%，但对医院给住院费用和住院时长带来的影响的高估幅度接近40%。平均而言，医院关闭通过将患者转移到更高质量的医院降低了患者死亡率，但这一效应差异很大。（JEL C43, G33, I11, I12, I18, L15）",
+  "abstract_cn_src": "We evaluate the validity of commonly used hospital quality indicators using hosp"
+ },
+ {
+  "doi": "10.1257/aer.20230586",
+  "journal": "AER",
+  "title": "Becoming Legible to the State: The Necessary but Not Sufficient Role of Identification in Taxation",
+  "authors": [
+   "Oyebola Okunogbe"
+  ],
+  "abstract": "Many lower-income countries know little about their citizens and their tax bases, hindering effective taxation. This paper studies the impact of making the tax base more “legible” to the state and signaling this legibility to taxpayers. Leveraging a new digital property database, a randomized experiment in Liberia finds that including identifying information (owners’ names and property photographs) in tax notices quadruples the likelihood of payment from 2 percent to over 8 percent, but only when the notice also details noncompliance penalties. Effects of the intervention persist to the fourth year. Results underscore that both legibility and enforcement are essential for taxation. (JEL H26, H71, K34, O17)",
+  "abstract_source": "crossref",
+  "volume": "116",
+  "issue": "12",
+  "pages": "4673-4698",
+  "online": "2026-12-01",
+  "print": "2026-12-01",
+  "first_seen": "2026-12-07",
+  "title_cn": "变得对国家可识别：身份识别在税收中必要但不充分的作用",
+  "abstract_cn": "许多低收入国家对其公民和税基了解甚少，阻碍了有效征税。本文研究使税基对国家更“可识别”，并向纳税人传递这种可识别性的影响。利用一个新的数字财产数据库，在利比里亚开展的一项随机实验发现，在税务通知中加入身份识别信息（所有者姓名和房产照片）会使缴税可能性增至四倍，从 2% 提高到 8% 以上，但前提是通知还详细说明未合规处罚。干预效果持续到第四年。结果表明，可识别性和执法对征税都至关重要。（JEL H26, H71, K34, O17）",
+  "abstract_cn_src": "Many lower-income countries know little about their citizens and their tax bases"
+ },
+ {
+  "doi": "10.1093/restud/rdag126",
+  "journal": "RES",
+  "title": "The Roles of Borrower Private Information and Mortgage Relief Design in Foreclosure Prevention",
+  "authors": [
+   "Lauri Kytömaa"
+  ],
+  "abstract": "I study frictions that prevent financial institutions from granting debt relief to struggling borrowers in the U.S. residential mortgage market. I contribute to a growing literature on selection markets in industrial organization by exploring how asymmetric information, transaction costs, and aid generosity associated with granting debt relief affect mortgage foreclosure outcomes. To disentangle these mechanisms, I introduce a structural model in which banks decide whether to offer debt relief to potentially distressed borrowers when processing relief is costly and borrowers hold private information about their financial well-being. I use my model to estimate the impact of the Federal Home Affordable Modification Program (HAMP) on mortgages originated prior to 2008. I find that HAMP incentive payments decreased foreclosures by 3%, but that information frictions increased total foreclosures by 22% relative to full information. I also find that the level of borrower relief under HAMP was insufficient for preventing 84% of foreclosures.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-12-01",
+  "print": "",
+  "first_seen": "2026-12-07",
+  "title_cn": "借款人私人信息与抵押贷款纾困设计在防止止赎中的作用",
+  "abstract_cn": "本文研究美国住宅抵押贷款市场中阻碍金融机构向陷入困境的借款人提供债务减免的摩擦。我考察与提供债务减免相关的信息不对称、交易成本和援助慷慨程度如何影响抵押贷款止赎结果，从而为产业组织中关于选择市场的日益增长的文献作出贡献。为厘清这些机制，我引入一个结构模型：当处理债务减免成本高昂且借款人对其财务状况拥有私人信息时，银行决定是否向可能陷入困境的借款人提供债务减免。我使用该模型估计联邦住房可负担修改计划（HAMP）对2008年前发放的抵押贷款的影响。我发现，HAMP激励支付使止赎减少3%，但相对于完全信息，信息摩擦使总止赎增加22%。我还发现，HAMP下的借款人减免水平不足以防止84%的止赎发生。",
+  "abstract_cn_src": "I study frictions that prevent financial institutions from granting debt relief "
+ },
+ {
+  "doi": "10.1086/745133",
+  "journal": "JPE",
+  "title": "Expectation and Wealth Heterogeneity in the Macroeconomy",
+  "authors": [
+   "Tobias Broer",
+   "Alexandre N Kohlhas",
+   "Kurt Mitman",
+   "Kathrin Schlafmann"
+  ],
+  "abstract": "",
+  "abstract_source": "",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-12-01",
+  "print": "",
+  "first_seen": "2026-12-07",
+  "title_cn": "宏观经济中的预期与财富异质性",
+  "abstract_cn": ""
+ },
+ {
+  "doi": "10.1086/744712",
+  "journal": "JPE",
+  "title": "The Impact of Female Teachers on Female Students’ Lifetime Well-Being",
+  "authors": [
+   "David Card",
+   "Ciprian Domnisoru",
+   "Seth Sanders",
+   "Lowell Taylor",
+   "Victoria Udalova"
+  ],
+  "abstract": "It is widely believed that female students benefit from being taught by female teachers, particularly when those teachers serve as counter-stereotypical role models. We study education in rural areas of the US circa 1940--a setting in which there were few professional female exemplars other than teachers--and find that female students were more successful when their primary-school teachers were disproportionately female. Impacts are lifelong: female students taught by female teachers were more likely to move up the educational ladder by completing high school and attending college, and had higher lifetime family income and increased longevity.",
+  "abstract_source": "working-paper",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-12-01",
+  "print": "",
+  "first_seen": "2026-12-07",
+  "title_cn": "女教师对女学生终身福祉的影响",
+  "abstract_cn": "人们普遍认为，女学生从由女教师授课中受益，尤其当这些教师充当反刻板印象的角色榜样时。我们研究约1940年美国农村地区的教育——在这一环境中，除教师外几乎没有职业女性典范——并发现，当小学教师中女性比例偏高时，女学生表现得更成功。影响贯穿一生：由女教师教授的女学生更可能通过完成高中学业和进入大学在教育阶梯上向上流动，并拥有更高的终身家庭收入和更长的寿命。",
+  "wp_source": "National Bureau of Economic Research",
+  "abstract_cn_src": "It is widely believed that female students benefit from being taught by female t"
+ },
+ {
+  "doi": "10.1093/qje/qjag062",
+  "journal": "QJE",
+  "title": "The Polarization Paradox: Why More Connections Can Divide Us",
+  "authors": [
+   "Arthur Campbell",
+   "C Matthew Leister",
+   "Philip Ushchev",
+   "Yves Zenou"
+  ],
+  "abstract": "On platforms such as Twitter/X, individuals selectively forward the political content that best aligns with their ideological preferences, along networks that have grown increasingly dense. We show that what circulates is shaped by the interaction between this repeated, selective resharing, which we call content filtering, and network density. Individuals and content are of three types (left, middle, right). Centrist content enjoys a pairwise comparison advantage, since extremists prefer it to the opposite extreme. Extreme content enjoys a preference advantage when extremists are numerous. Density determines which force wins. Sparse networks, as in pre-digital word of mouth, produce exclusively centrist content even when extremists dominate the population. Dense networks mirror the population. In between, more connections can abruptly flip the information environment from full moderation to full polarization. Holding views fixed, selective forwarding on denser platforms can thus polarize what people see, a channel complementary to belief- and homophily-based explanations.",
+  "abstract_source": "crossref",
+  "volume": "",
+  "issue": "",
+  "pages": "",
+  "online": "2026-11-30",
+  "print": "",
+  "first_seen": "2026-12-07",
+  "title_cn": "极化悖论：为何更多联系反而会使我们分裂",
+  "abstract_cn": "在 Twitter/X 等平台上，个体会选择性地转发最符合其意识形态偏好的政治内容，而其所沿循的网络正变得日益稠密。我们表明，传播内容由这种重复的选择性再分享——我们称之为内容过滤——与网络密度之间的相互作用塑造。个体和内容均分为三类（左翼、中间派、右翼）。中间派内容具有两两比较优势，因为极端主义者相对于相反极端更偏好它。当极端主义者人数众多时，极端内容具有偏好优势。网络密度决定哪一种力量占优。稀疏网络——如前数字时代的口口相传——即使极端主义者占人口多数，也只会产生中间派内容。稠密网络则反映人口构成。介于两者之间时，更多连接可能骤然将信息环境从完全温和化翻转为完全极化。因此，在观点给定的情况下，较稠密平台上的选择性转发可能使人们看到的内容极化，这是一条与基于信念和基于同质性的解释互补的渠道。",
+  "abstract_cn_src": "On platforms such as Twitter/X, individuals selectively forward the political co"
+ },
+ {
   "doi": "10.1093/restud/rdag130",
   "journal": "RES",
   "title": "Juking the Stats: Policing, Misreporting, and Policy Evaluation",
@@ -252,7 +565,7 @@
    "Andreas Kleiner",
    "Kun Zhang"
   ],
-  "abstract": "We study the role of hard information in contractual and market settings in which the receiver can flexibly adjust allocations and transfers in response to the sender's disclosure. These settings include monopoly pricing, insurance contracting, and policy negotiations. Across these settings, the sender is worst off if she reveals her type completely because the receiver would then adjust the terms of trade to extract her surplus. Taking this feature as our central departure from the literature, we characterize the entire set of equilibrium payoffs in these disclosure games. We prove an equivalence result: a payoff profile can be approximated by an equilibrium of the disclosure game if and only if it can be achieved through information design. Thus, there exist equilibria in which the sender obtains approximately her commitment payoff.",
+  "abstract": "We study the role of hard information in contractual and market settings in which the receiver can flexibly adjust allocations and transfers in response to the sender’s disclosure. These settings include monopoly pricing, insurance contracting, and policy negotiations. Across these settings, the sender is worst off if she reveals her type completely because the receiver would then adjust the terms of trade to extract her surplus. Taking this feature as our central departure from the literature, we characterize the entire set of equilibrium payoffs in these disclosure games. We prove an equivalence result: a payoff profile can be approximated by an equilibrium of the disclosure game if and only if it can be achieved through information design. Thus, there exist equilibria in which the sender obtains approximately her commitment payoff.",
   "abstract_source": "crossref",
   "volume": "",
   "issue": "",
@@ -3079,8 +3392,8 @@
   "authors": [
    "Thomas G. Wollmann"
   ],
-  "abstract": "",
-  "abstract_source": "",
+  "abstract": "Charles River Associates, the Hal White Antitrust",
+  "abstract_source": "working-paper",
   "volume": "",
   "issue": "",
   "pages": "000-000",
@@ -3088,7 +3401,9 @@
   "print": "",
   "first_seen": "2026-10-24",
   "title_cn": "如何规避合并审查：隐蔽整合及其对美国透析行业的影响",
-  "abstract_cn": ""
+  "abstract_cn": "Charles River Associates，Hal White 反垄断",
+  "wp_source": "National Bureau of Economic Research",
+  "abstract_cn_src": "Charles River Associates, the Hal White Antitrust"
  },
  {
   "doi": "10.1093/restud/rdag081",
